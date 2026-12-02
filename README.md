@@ -21,4 +21,6 @@ composer require componenta/http-psr componenta/http-psr-guzzle
 
 ## Boundary
 
-This package only supplies concrete factories. Use `componenta/http-psr` for server request creator wiring.
+All six aliases resolve to the same Guzzle factory. The returned messages and streams follow Guzzle's native behavior. A stream created from a regular resource shares its cursor and can return the still-open resource via `detach()`.
+
+Use `componenta/http-psr` for server request creator wiring.
